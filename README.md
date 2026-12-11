@@ -159,32 +159,7 @@ flowchart LR
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=knownasyuva-source&bg_color=0D1117&color=38BDF8&line=818CF8&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
 </div>
 
-### 🏆 Trophies
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=knownasyuva-source&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake.svg" />
-    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
-  </picture>
-</div>
-
-## 🌌 3D Contribution Graph
-
-
-## 💬 Quote of the Moment
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random quote" />
-</div>
 
 ## 📫 Let's Connect
 
