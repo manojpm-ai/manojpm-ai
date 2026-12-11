@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Manoj%20P%20M&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Creative%20Technologist&descAlignY=58&descSize=18" width="100%" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Manoj%20P%20M&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Creative%20Technologist&descAlignY=60&descSize=18" width="100%" alt="header" />
 </div>
 
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&height=45&lines=Building+Explainable+AI+%26+LLM+Pipelines;Handwriting+OCR+%E2%86%92+Rubric-Based+Grading;Turning+Academic+Research+into+Real+Software;Hackathons+%7C+Hardware+%7C+Open+Source;Always+Learning+%7C+Always+Shipping" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+Explainable+AI+%26+LLM+Pipelines;Handwriting+OCR+%E2%86%92+Rubric-Based+Grading;Turning+Academic+Research+into+Real+Software;Hackathons+%7C+Hardware+%7C+Open+Source;Always+Learning+%7C+Always+Shipping" alt="Typing SVG" />
   </a>
 </div>
 
@@ -14,7 +14,7 @@
   <img src="https://komarev.com/ghpvc/?username=knownasyuva-source&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/knownasyuva-source?label=FOLLOWERS&style=for-the-badge&color=6366f1&logo=github" alt="Followers" />
   <img src="https://img.shields.io/github/stars/knownasyuva-source?label=TOTAL%20STARS&style=for-the-badge&color=10b981&logo=github" alt="Total Stars" />
-  <img src="https://img.shields.io/badge/Location-Mysuru%2C%20India-f59e0b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://img.shields.io/badge/Mysuru%2C%20India-f59e0b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </div>
 
 <br/>
@@ -25,39 +25,41 @@
   <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 👨‍💻 About Me
+
+<table>
+<tr>
+<td width="60%" valign="top">
 
 ```yaml
 name: Manoj P M
 role: AI Engineer | Full-Stack Developer | Creative Technologist
-education: B.E. Computer Science & Engineering (Artificial Intelligence)
+education: B.E. CSE (Artificial Intelligence)
 institution: Maharaja Institute of Technology, Mysore
 location: Mysuru, Karnataka, India
 current_focus:
-  - Explainable AI & rubric-based LLM evaluation systems
+  - Explainable AI & rubric-based LLM evaluation
   - Handwriting OCR (PaddleOCR, TrOCR) & NLP pipelines
-  - Interactive full-stack web apps & automated bot workflows
+  - Interactive full-stack apps & automated bot workflows
 interests:
-  - Generative AI & Retrieval-Augmented Generation (RAG)
+  - Generative AI & RAG
   - Hardware innovation & clean architecture
 open_to:
-  - Hackathons, open-source collaboration, AI research discussions
+  - Hackathons, open-source, AI research discussions
 ```
 
-<details>
-<summary><b>⚡ Quick facts (click to expand)</b></summary>
-<br/>
+</td>
+<td width="40%" valign="top" align="center">
 
-- 🔭 Currently building AI evaluation systems that grade handwritten answer scripts
-- 🌱 Deepening my skills in LLM apps, RAG, and full-stack TypeScript
-- 🏆 Always up for a hackathon
-- 💬 Ask me about: Python, React, OCR, LLM pipelines, DSA
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=818CF8&vCenter=true&width=300&height=120&lines=%F0%9F%94%AD+Building+AI+evaluation+systems;%F0%9F%8C%B1+Learning+LLM+apps+%26+RAG;%E2%9A%A1+Shipping+full-stack+TypeScript;%F0%9F%8F%86+Always+up+for+a+hackathon" alt="Currently" />
 
-</details>
+</td>
+</tr>
+</table>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🧰 Tech Stack
 
@@ -77,7 +79,7 @@ open_to:
 
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🚀 Featured Projects
 
@@ -122,8 +124,6 @@ open_to:
 </table>
 </div>
 
-> 💡 After pushing your project repos, replace the two repository links above with the direct repo URLs.
-
 ### 🔬 How the Smart Evaluation Pipeline Works
 
 ```mermaid
@@ -142,7 +142,7 @@ flowchart LR
     style F fill:#0F2027,stroke:#10b981,color:#fff
 ```
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 📊 Live GitHub Dashboard
 
@@ -165,46 +165,31 @@ flowchart LR
   <img src="https://github-profile-trophy.vercel.app/?username=knownasyuva-source&theme=darkhub&no-frame=true&no-bg=true&margin-w=12&column=7" alt="Trophies" />
 </div>
 
----
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
 ## 🐍 Contribution Snake
 
-name: Generate Snake Animation
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake.svg" />
+    <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
+  </picture>
+</div>
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"   # every 12 hours
-  workflow_dispatch:          # allows manual run from the Actions tab
-  push:
-    branches:
-      - main
+## 🌌 3D Contribution Graph
 
-permissions:
-  contents: write
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution graph" />
+</div>
 
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    steps:
-      - name: Generate snake SVGs
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3.1.0
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+## 💬 Quote of the Moment
 
-
----
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random quote" />
+</div>
 
 ## 📫 Let's Connect
 
