@@ -1,6 +1,29 @@
-# 💫 About Me:
-# Hi, I'm Manoj P M 👋<br><br>**AI & Full-Stack Developer | Building LLM-Driven EdTech, Scalable Next.js Apps & Patent-Pending IoT Systems**<br><br>---<br><br>### About Me<br><br>- 🔭 **Currently working on:** Architecting an AI-Powered Smart Evaluation System (handwritten OCR + LLM rubric-based grading) and developing the official Next.js web portal for the Department of CSE (AI) at MIT Mysore.<br>- 👯 **Looking to collaborate on:** Applied Machine Learning systems, LLM-driven EdTech platforms, full-stack Next.js/TypeScript applications, and embedded IoT prototypes.<br>- 🤝 **Looking for help with:** Scaling OCR-to-LLM evaluation pipelines, MLOps best practices, and optimizing production deployments for ML web applications.<br>- 🌱 **Currently learning:** Advanced LLM evaluation architectures, end-to-end ML deployment workflows, and intellectual property/patent filing for hardware innovations.<br>- 💬 **Ask me about:** Python (`scikit-learn`, `pandas`, `Streamlit`), Next.js, TypeScript, full-stack ML applications, and Arduino hardware prototyping.<br>- ⚡ **Fun fact:** Engineered an Arduino-based automated crop-protection canopy to safeguard harvested paddy from sudden rainfall—securing 2nd place out of 80 teams at an EC hackathon and advancing to the patent filing stage.<br><br>---<br><br>### Tech Stack<br><br>**Languages & Web**<br><br>![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)<br>![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)<br>![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)<br><br>**Machine Learning & Data**<br><br>![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)<br>![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)<br>![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)<br><br>**Hardware & Tools**<br><br>![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)<br>![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)<br>![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)<br>![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+# Manoj P M
 
+CSE (AI) undergraduate at MIT Mysore. I build machine learning web apps, Next.js sites, and Arduino hardware prototypes.
+
+### What I'm Working On
+- **AI Smart Evaluation System:** Handwritten answer sheet OCR paired with LLM-based rubric grading.
+- **Automated Crop Protection Canopy:** Arduino and rain-sensor system built to protect drying paddy from sudden rain. Finished 2nd out of 80 teams at an EC department hackathon and currently in the patent filing stage.
+
+### Stack
+
+**Languages & Web**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+**ML & Data**  
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+
+**Hardware & Tools**  
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/manoj.55x) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/pmmanoj55x) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/knownasyuva55) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@manoj.55x) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:knownasyuva@gmail.com) 
