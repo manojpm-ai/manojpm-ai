@@ -1,178 +1,82 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=240&section=header&text=Manoj%20P%20M&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20Full-Stack%20Developer%20%E2%80%A2%20Creative%20Technologist&descAlignY=60&descSize=18" width="100%" alt="header" />
-</div>
+<p align="center">
+  <img src="./assets/banner.png" width="100%" alt="Manoj P M - AI Engineer | Full-Stack Developer" />
+</p>
 
-<div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=760&height=45&lines=Building+Explainable+AI+%26+LLM+Pipelines;Handwriting+OCR+%E2%86%92+Rubric-Based+Grading;Turning+Academic+Research+into+Real+Software;Hackathons+%7C+Hardware+%7C+Open+Source;Always+Learning+%7C+Always+Shipping" alt="Typing SVG" />
-  </a>
-</div>
+<h2 align="center">Namaste 🙏 I'm Manoj P M</h2>
 
-<br/>
+⚡ I work on **AI and full-stack development**, building explainable LLM and OCR systems and modern web apps. I'm pursuing my **B.E. in Computer Science & Engineering (Artificial Intelligence)** at Maharaja Institute of Technology, Mysore, while sharpening my programming skills, joining hackathons and turning academic research into real software. 🚀
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=knownasyuva-source&label=PROFILE%20VIEWS&color=0ea5e9&style=for-the-badge" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/knownasyuva-source?label=FOLLOWERS&style=for-the-badge&color=6366f1&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/knownasyuva-source?label=TOTAL%20STARS&style=for-the-badge&color=10b981&logo=github" alt="Total Stars" />
-  <img src="https://img.shields.io/badge/Mysuru%2C%20India-f59e0b?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/pmmanojpro"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/knownasyuva-source"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 👨‍💻 About Me
+## 🪄 About Me
 
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="55%" valign="top">
 
-```yaml
-name: Manoj P M
-role: AI Engineer | Full-Stack Developer | Creative Technologist
-education: B.E. CSE (Artificial Intelligence)
-institution: Maharaja Institute of Technology, Mysore
-location: Mysuru, Karnataka, India
-current_focus:
-  - Explainable AI & rubric-based LLM evaluation
-  - Handwriting OCR (PaddleOCR, TrOCR) & NLP pipelines
-  - Interactive full-stack apps & automated bot workflows
-interests:
-  - Generative AI & RAG
-  - Hardware innovation & clean architecture
-open_to:
-  - Hackathons, open-source, AI research discussions
-```
+🌱 I'm currently developing my **AI / LLM** and **full-stack** skills<br/><br/>
+👨‍💻 I built an **AI Smart Evaluation System** (OCR + LLM rubric scoring) and an **AI-Powered Faculty Evaluation System** (React, Vite, TypeScript, Gemini)<br/><br/>
+💬 Ask me about **Python, C, DSA, OOP, React, TypeScript, OCR and LLM apps**<br/><br/>
+🤖 Interested in Artificial Intelligence, Machine Learning, NLP, Computer Vision and hardware innovation<br/><br/>
+🏆 Always up for hackathons and open-source collaboration<br/><br/>
+✨ I enjoy turning research ideas into clean, working software
 
 </td>
-<td width="40%" valign="top" align="center">
+<td width="45%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=2500&pause=800&color=818CF8&vCenter=true&width=300&height=120&lines=%F0%9F%94%AD+Building+AI+evaluation+systems;%F0%9F%8C%B1+Learning+LLM+apps+%26+RAG;%E2%9A%A1+Shipping+full-stack+TypeScript;%F0%9F%8F%86+Always+up+for+a+hackathon" alt="Currently" />
+<img src="./assets/dev-desk.svg" width="100%" alt="Developer at work" />
 
 </td>
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
+### 🌞 Reach Me on:
 
-## 🧰 Tech Stack
-
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=py,java,c,cpp,js,ts,html,css&theme=dark" alt="Languages" />
-
-**AI / ML & Frameworks**
-
-<img src="https://skillicons.dev/icons?i=pytorch,sklearn,react,vite,nodejs,fastapi,tailwind&theme=dark" alt="Frameworks" />
-
-**Databases, DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=sqlite,mysql,git,github,vscode,linux,docker,aws&theme=dark" alt="Tools" />
-
-</div>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 🚀 Featured Projects
-
-<div align="center">
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">🧠 AI Smart Evaluation System</h3>
-      <p align="center">
-        End-to-end automated grading for handwritten descriptive exam scripts using <b>OCR</b>, <b>regex chunking</b>, <b>LLM rubric scoring</b>, and <b>Telegram 2FA + result dispatch</b>.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-        <img src="https://img.shields.io/badge/PaddleOCR-0052D9?style=flat-square" />
-        <img src="https://img.shields.io/badge/LLM-8A2BE2?style=flat-square" />
-        <img src="https://img.shields.io/badge/Telegram_Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" />
-      </p>
-      <p align="center">
-        <a href="https://github.com/knownasyuva-source">
-          <img src="https://img.shields.io/badge/View_Repository-0ea5e9?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🎓 AI-Powered Faculty Evaluation System</h3>
-      <p align="center">
-        A modern web platform for faculty evaluation with AI-generated insights, built with <b>React</b>, <b>Vite</b>, <b>TypeScript</b> and the <b>Gemini API</b>.
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-        <img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
-      </p>
-      <p align="center">
-        <a href="https://github.com/knownasyuva-source">
-          <img src="https://img.shields.io/badge/View_Repository-6366f1?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
-</table>
-</div>
-
-### 🔬 How the Smart Evaluation Pipeline Works
-
-```mermaid
-flowchart LR
-    A[📄 Scanned Answer Script] --> B[🔍 Handwriting OCR<br/>PaddleOCR / TrOCR]
-    B --> C[✂️ Regex Chunking<br/>Split by question]
-    C --> D[🤖 LLM Rubric Scoring<br/>Explainable marks]
-    D --> E[🔐 Telegram 2FA]
-    E --> F[📬 Result Dispatch]
-
-    style A fill:#0F2027,stroke:#38BDF8,color:#fff
-    style B fill:#203A43,stroke:#38BDF8,color:#fff
-    style C fill:#203A43,stroke:#818CF8,color:#fff
-    style D fill:#2C5364,stroke:#818CF8,color:#fff
-    style E fill:#203A43,stroke:#10b981,color:#fff
-    style F fill:#0F2027,stroke:#10b981,color:#fff
-```
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider" />
-
-## 📊 Live GitHub Dashboard
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=knownasyuva-source&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&include_all_commits=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=knownasyuva-source&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=knownasyuva-source&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=knownasyuva-source&bg_color=0D1117&color=38BDF8&line=818CF8&point=ffffff&area=true&hide_border=true" width="95%" alt="Contribution Activity Graph" />
-</div>
-
-
-
-## 📫 Let's Connect
-
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=4000&pause=1500&color=818CF8&center=true&vCenter=true&width=600&lines=Have+an+idea%3F+Let's+build+it+together.;Open+to+hackathons+%26+collaborations." alt="Connect" />
-  <br/><br/>
-  <a href="https://www.linkedin.com/in/pmmanojpro"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/knownasyuva-source"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</div>
+<a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+<a href="https://www.linkedin.com/in/pmmanojpro"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/knownasyuva-source"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 
 <br/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="footer" />
-</div>
+<h2 align="center">📚 Languages &amp; Tools I Have Placed My Hands On</h2>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,fastapi,py,c,cpp,java,pytorch,tensorflow,sklearn,opencv,mysql,git,github,vscode,pycharm,linux,docker,figma,notion,postman&perline=9&theme=dark" alt="Languages and tools" />
+</p>
+
+<h2 align="center">💻 Tech Stack:</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
+  <br/>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+<h2 align="center">☕ Support Me</h2>
+
+<p align="center">
+  <a href="https://github.com/knownasyuva-source?tab=followers"><img src="https://img.shields.io/badge/Follow%20me-on%20GitHub-181717?style=for-the-badge&logo=github" alt="Follow" /></a>
+  <a href="https://github.com/knownasyuva-source?tab=repositories"><img src="https://img.shields.io/badge/Star%20my-repositories-FFDD00?style=for-the-badge&logo=github&logoColor=black" alt="Star" /></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/knownasyuva-source/knownasyuva-source/output/github-snake-dark.svg" />
+  </picture>
+</p>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="rainbow line" />
