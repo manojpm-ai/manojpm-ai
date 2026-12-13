@@ -1,9 +1,4 @@
-<p align="center">
-  <img src="./manojpm-ai.svg" width="100%" alt="Manoj PM GitHub ASCII profile card" />
-</p>
-<p align="center">
-  <img src="./manojpm-ai.svg" width="100%" alt="Manoj PM GitHub ASCII profile card" />
-</p>
+
 
 <p align="center">
   <img src="./assets/banner.png" width="100%" alt="Manoj P M - AI Engineer | Full-Stack Developer" />
