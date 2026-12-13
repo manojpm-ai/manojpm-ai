@@ -10,18 +10,18 @@
 
 I work on **AI and full-stack development**, building explainable LLM and OCR systems and modern web apps. I'm pursuing my **B.E. in Computer Science & Engineering (Artificial Intelligence)** at Maharaja Institute of Technology, Mysore, while sharpening my programming skills, joining hackathons and turning academic research into real software.
 
--->>>>>>> About Me
+-->>>>>>>>>>> About Me
 
 <table>
 <tr>
 <td width="55%" valign="top">
 
-I'm currently developing my **AI / LLM** and **full-stack** skills<br/><br/>
-I built an **AI Smart Evaluation System** (OCR + LLM rubric scoring) and an **AI-Powered Faculty Evaluation System** (React, Vite, TypeScript, Gemini)<br/><br/>
-Ask me about **Python, C, DSA, OOP, React, TypeScript, OCR and LLM apps**<br/><br/>
-Interested in Artificial Intelligence, Machine Learning, NLP, Computer Vision and hardware innovation<br/><br/>
-Always up for hackathons and open-source collaboration<br/><br/>
-I enjoy turning research ideas into clean, working software
+-->-> I'm currently developing my **AI / LLM** and **full-stack** skills<br/><br/>
+-->-> I built an **AI Smart Evaluation System** (OCR + LLM rubric scoring) and an **AI-Powered Faculty Evaluation System** (React, Vite, TypeScript, Gemini)<br/><br/>
+-->-> Ask me about **Python, C, DSA, OOP, React, TypeScript, OCR and LLM apps**<br/><br/>
+-->-> Interested in Artificial Intelligence, Machine Learning, NLP, Computer Vision and hardware innovation<br/><br/>
+-->-> Always up for hackathons and open-source collaboration<br/><br/>
+-->-> I enjoy turning research ideas into clean, working software
 
 </td>
 <td width="45%" align="center" valign="middle">
@@ -32,7 +32,7 @@ I enjoy turning research ideas into clean, working software
 </tr>
 </table>
 
--->>>>>> Reach Me on:
+-->>>>>>>>>>> Reach Me on:
 
 <a href="mailto:your-real-email@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://www.linkedin.com/in/pmmanojpro"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
