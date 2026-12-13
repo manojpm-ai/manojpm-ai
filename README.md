@@ -1,9 +1,3 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="light_mode.svg" />
-  <img alt="manojpm-ai's GitHub profile" src="dark_mode.svg" />
-</picture>
-
 <p align="center">
   <img src="./assets/banner.png" width="100%" alt="Manoj P M - AI Engineer | Full-Stack Developer" />
 </p>
