@@ -12,6 +12,14 @@
 
 I work on **AI and full-stack development**, building explainable LLM and OCR systems and modern web apps. I'm pursuing my **B.E. in Computer Science & Engineering (Artificial Intelligence)** at Maharaja Institute of Technology, Mysore, while sharpening my programming skills, joining hackathons and turning academic research into real software.
 
+
+<h2 align="center">🖥️ GitHub Profile Dashboard</h2>
+
+<p align="center">
+  <img src="https://gh.crafter.run/manojpm-ai?theme=dark&cols=110" width="100%" alt="Manoj PM GitHub profile dashboard" />
+</p>
+
+
 -->>>>>>>>>>> About Me
 
 <table>
