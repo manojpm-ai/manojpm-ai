@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="./manojpm-ai.svg" width="100%" alt="Manoj PM GitHub ASCII profile card" />
+  <img
+    src="./manojpm-ai-animated-optimized.gif"
+    width="100%"
+    alt="Manoj PM portrait forming from animated particles"
+  />
 </p>
 
 <p align="center">
