@@ -1,8 +1,8 @@
 <p align="center">
   <img
-    src="./manojpm-ai-one-time.gif"
+    src="./manojpm-ai-animated-optimized.gif"
     width="100%"
-    alt="Manoj PM portrait forming from particles"
+    alt="Manoj PM portrait forming from animated particles"
   />
 </p>
 
